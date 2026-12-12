@@ -5,7 +5,7 @@
   "purpose": "설치·업데이트 배포물 공개 저장소 — 저장소에는 안내·변경 사항·고지·체크섬만, 설치 파일은 GitHub Release 자산으로 (git add 금지)",
   "source": {
     "kind": "main",
-    "commit": "2002ec4a2fb395bc6b4499fb10c8b734ecf0d95b"
+    "commit": "0df08256fa837c31ffcff684b1c6c169bced29c8"
   },
   "files": [
     {
@@ -21,7 +21,7 @@
     {
       "path": "README.md",
       "bytes": 9983,
-      "sha256": "EA5BB3B513F1347A7F77729993DFC238B1375A9AE7FBFD0ACC12057B11F8ADB6"
+      "sha256": "E4A35D24E5C2C6EBD406CD6BB987552AD0362AFE0AAD2AAB61713D5668FB1189"
     },
     {
       "path": "TERMS.ko.md",
@@ -35,8 +35,8 @@
     },
     {
       "path": "THIRD-PARTY-NOTICES.txt",
-      "bytes": 1677222,
-      "sha256": "96FBCAAFA3622FED1866DAA18295419769602B325F2DDF851F2AF7C06D13BCF7"
+      "bytes": 1689074,
+      "sha256": "D32FCE07BD506AA76CDD69A323558FA7F971C3EEC4872A4E4256AD57EEF6219F"
     },
     {
       "path": "assets/ai.svg",
@@ -74,14 +74,14 @@
       "sha256": "9D737254E273F66ADA0865335DD20BF8E178B73073266E33E15D7CDFCE08007C"
     },
     {
-      "path": "releases/1.1.4/CHANGES.md",
-      "bytes": 3316,
-      "sha256": "1483A54F76ACE1F390239E0B9678CB5F353DA41330ED7C61124728CFDE5D4FE4"
+      "path": "releases/1.2.0-beta1/CHANGES.md",
+      "bytes": 3332,
+      "sha256": "E14B38D8F8E0656AA8DFFE6F650A54826BFD24C055720BFA59582D58890EC2E1"
     },
     {
-      "path": "releases/1.1.4/SHA256SUMS.txt",
-      "bytes": 425,
-      "sha256": "7C73EB4B4C05841DF69A762BF47E35E3AA7ACAFC8C7ECF8FCF8F345B79DE4314"
+      "path": "releases/1.2.0-beta1/SHA256SUMS.txt",
+      "bytes": 437,
+      "sha256": "B11F780067413D0F45BEDEE4EF35044E00F6ED077F8E11DC275648CC8AF45BD2"
     },
     {
       "path": "site/index.html",
@@ -106,34 +106,34 @@
   ],
   "release_assets_not_in_git": [
     {
-      "name": "DreyBrowser-1.1.4-Setup.exe",
-      "source": "out/2026-12-11_v114-publication/release-assets/DreyBrowser-1.1.4-Setup.exe",
-      "bytes": 198014804,
-      "sha256": "BBE10BB774882E69B57058A4B494436908D640964BA095C0BC2868BE8BF96342"
+      "name": "DreyBrowser-1.2.0-beta1-Setup.exe",
+      "source": "out/2026-12-12_v120b1-publication/release-assets/DreyBrowser-1.2.0-beta1-Setup.exe",
+      "bytes": 198851145,
+      "sha256": "A982B72F0F68C5482F86207BB72B104A03604D732DBA44A4576830519717C06F"
     },
     {
-      "name": "DreyBrowser-1.1.4-full.nupkg",
-      "source": "out/2026-12-11_v114-publication/release-assets/DreyBrowser-1.1.4-full.nupkg",
-      "bytes": 190431572,
-      "sha256": "32BFF32EA85A8DCB38EC6D8851CEDDE891F66E1A4D44EE80451D0C1351228D8F"
+      "name": "DreyBrowser-1.2.0-beta1-full.nupkg",
+      "source": "out/2026-12-12_v120b1-publication/release-assets/DreyBrowser-1.2.0-beta1-full.nupkg",
+      "bytes": 191267913,
+      "sha256": "5A9EB03848EF26BDDD94A2FA27D7D5990633EF83394A062339337B44E0B2CA4D"
     },
     {
       "name": "releases.win.json",
-      "source": "out/2026-12-11_v114-publication/release-assets/releases.win.json",
-      "bytes": 257,
-      "sha256": "17EC71DA1938DB8F9298E68B55A8CC6F5FE215E02C7D7D19E7285CDA698C8FDC"
+      "source": "out/2026-12-12_v120b1-publication/release-assets/releases.win.json",
+      "bytes": 269,
+      "sha256": "79E4617FEBD7497E5BFF3425D582E53D39BC6FF0AFADCBECB356FC5033B13A16"
     },
     {
       "name": "RELEASES",
-      "source": "out/2026-12-11_v114-publication/release-assets/RELEASES",
-      "bytes": 82,
-      "sha256": "9C5C738F04293C287BA6557F03AF60ADBB639383A615E97CC7EFEF4762462174"
+      "source": "out/2026-12-12_v120b1-publication/release-assets/RELEASES",
+      "bytes": 88,
+      "sha256": "CF022423981EBA1E7C2DAEB55FCE42AF7A3A2CAF33D3979B320D9A7EF047C786"
     },
     {
       "name": "CHANGES.md",
-      "source": "out/2026-12-11_v114-publication/release-assets/CHANGES.md",
-      "bytes": 3316,
-      "sha256": "1483A54F76ACE1F390239E0B9678CB5F353DA41330ED7C61124728CFDE5D4FE4"
+      "source": "out/2026-12-12_v120b1-publication/release-assets/CHANGES.md",
+      "bytes": 3332,
+      "sha256": "E14B38D8F8E0656AA8DFFE6F650A54826BFD24C055720BFA59582D58890EC2E1"
     }
   ],
   "scan": {
@@ -1208,391 +1208,391 @@
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 14592
+        "line": 14801
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 14844
+        "line": 15053
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 15140
+        "line": 15349
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 15146
+        "line": 15355
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 15310
+        "line": 15519
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 15715
+        "line": 15924
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 15810
+        "line": 16019
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 16026
+        "line": 16235
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 16278
+        "line": 16487
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 16574
+        "line": 16783
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 16580
+        "line": 16789
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 16744
+        "line": 16953
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 17149
+        "line": 17358
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 17244
+        "line": 17453
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 17474
+        "line": 17683
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 17564
+        "line": 17773
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 17564
+        "line": 17773
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 17695
+        "line": 17904
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 17991
+        "line": 18200
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 17997
+        "line": 18206
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 18161
+        "line": 18370
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 18566
+        "line": 18775
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 18661
+        "line": 18870
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 18777
+        "line": 18986
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 18867
+        "line": 19076
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 18867
+        "line": 19076
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 18998
+        "line": 19207
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 19294
+        "line": 19503
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 19300
+        "line": 19509
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 19464
+        "line": 19673
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 19869
+        "line": 20078
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 19964
+        "line": 20173
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 20066
+        "line": 20275
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 20318
+        "line": 20527
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 20614
+        "line": 20823
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 20620
+        "line": 20829
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 20784
+        "line": 20993
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 21189
+        "line": 21398
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 21284
+        "line": 21493
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 21500
+        "line": 21709
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 21752
+        "line": 21961
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 22048
+        "line": 22257
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 22054
+        "line": 22263
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 22218
+        "line": 22427
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 22623
+        "line": 22832
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 22718
+        "line": 22927
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 22934
+        "line": 23143
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 23186
+        "line": 23395
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 23482
+        "line": 23691
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 23488
+        "line": 23697
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 23652
+        "line": 23861
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 24057
+        "line": 24266
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 24152
+        "line": 24361
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 24382
+        "line": 24591
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 24623
+        "line": 24832
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 24919
+        "line": 25128
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 24925
+        "line": 25134
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 25089
+        "line": 25298
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 25494
+        "line": 25703
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 25589
+        "line": 25798
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 26877
+        "line": 27086
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 27624
+        "line": 27833
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 27750
+        "line": 27959
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 30943
+        "line": 31153
       },
       {
         "rule": "license_author_email",
         "severity": "review",
         "path": "THIRD-PARTY-NOTICES.txt",
-        "line": 30945
+        "line": 31155
       }
     ]
   },
