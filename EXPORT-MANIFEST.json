@@ -5,7 +5,7 @@
   "purpose": "설치·업데이트 배포물 공개 저장소 — 저장소에는 안내·변경 사항·고지·체크섬만, 설치 파일은 GitHub Release 자산으로 (git add 금지)",
   "source": {
     "kind": "main",
-    "commit": "586e43ee4468e5f791010761afc7cdc5b9ee4a9a"
+    "commit": "b0ee32dfc93a90d4b3dce5ee8385cc27008c89e4"
   },
   "files": [
     {
@@ -21,7 +21,7 @@
     {
       "path": "README.md",
       "bytes": 9983,
-      "sha256": "0DF987843DE279240A916B33B667404F3FC9D8D11A04823137A533EB0EE6189B"
+      "sha256": "52816DE71FA2F53F6C8F2C9044E2AA64E3684079E1E23F21F567098FB38E8BAF"
     },
     {
       "path": "TERMS.ko.md",
@@ -74,14 +74,14 @@
       "sha256": "9D737254E273F66ADA0865335DD20BF8E178B73073266E33E15D7CDFCE08007C"
     },
     {
-      "path": "releases/1.2.1/CHANGES.md",
-      "bytes": 4086,
-      "sha256": "CA693F5A1A85A090B6EE10E3D422122080872397026F096ACBE0D0146454CB85"
+      "path": "releases/1.2.2/CHANGES.md",
+      "bytes": 2186,
+      "sha256": "4E848BFD89EED3E6953A19BC431BE161FDE215F130481652E8CB38DEC0655C01"
     },
     {
-      "path": "releases/1.2.1/SHA256SUMS.txt",
+      "path": "releases/1.2.2/SHA256SUMS.txt",
       "bytes": 425,
-      "sha256": "24FF9655115817A1205CB3B9343BC3710CF7D622E28F53BC621EB8587BFD414A"
+      "sha256": "977C80A734AB32A91F94965A299B63097FCF9E3D88995346155E97754A872554"
     },
     {
       "path": "site/index.html",
@@ -106,34 +106,34 @@
   ],
   "release_assets_not_in_git": [
     {
-      "name": "DreyBrowser-1.2.1-Setup.exe",
-      "source": "out/2026-12-18_v121-publication/release-assets/DreyBrowser-1.2.1-Setup.exe",
-      "bytes": 242384758,
-      "sha256": "CA1C12538FA857727270CCE1AD3E71DF51D637F762665C099014FBB03E84DC41"
+      "name": "DreyBrowser-1.2.2-Setup.exe",
+      "source": "out/2026-12-19_v122-publication/release-assets/DreyBrowser-1.2.2-Setup.exe",
+      "bytes": 242406894,
+      "sha256": "80F59D0213C8E5326A664C5C29DD1FBFF8D1D8B278B95ECB88C99A14642F5E3B"
     },
     {
-      "name": "DreyBrowser-1.2.1-full.nupkg",
-      "source": "out/2026-12-18_v121-publication/release-assets/DreyBrowser-1.2.1-full.nupkg",
-      "bytes": 234801526,
-      "sha256": "B2AACAAB14385F71F3B84177BFE58D8F481771B63E71EF77FD1AA09C6D9778B2"
+      "name": "DreyBrowser-1.2.2-full.nupkg",
+      "source": "out/2026-12-19_v122-publication/release-assets/DreyBrowser-1.2.2-full.nupkg",
+      "bytes": 234823662,
+      "sha256": "FFC4DF5085C5D36FD0CFB945E04493756394D260152F833BA061CF6201CD8BDC"
     },
     {
       "name": "releases.win.json",
-      "source": "out/2026-12-18_v121-publication/release-assets/releases.win.json",
+      "source": "out/2026-12-19_v122-publication/release-assets/releases.win.json",
       "bytes": 363,
-      "sha256": "19E9D00196CC7FBC38456F49192F4A5A51C811BAACB9C5CF8A33CA88AD5ADE81"
+      "sha256": "2F8E3FF69261C5D18D2C70FE6A665705FFA5EE246F21655B05659F329586EE00"
     },
     {
       "name": "RELEASES",
-      "source": "out/2026-12-18_v121-publication/release-assets/RELEASES",
+      "source": "out/2026-12-19_v122-publication/release-assets/RELEASES",
       "bytes": 82,
-      "sha256": "E3E71BB5F35C612AF0D88ADB8403331891B36D0EEF16BF8E49B0AA54799B1E22"
+      "sha256": "6BCDD3BCA1C8BF29D606D382D2293A18844346114ED5381F7C0AA985299D8541"
     },
     {
       "name": "CHANGES.md",
-      "source": "out/2026-12-18_v121-publication/release-assets/CHANGES.md",
-      "bytes": 4086,
-      "sha256": "CA693F5A1A85A090B6EE10E3D422122080872397026F096ACBE0D0146454CB85"
+      "source": "out/2026-12-19_v122-publication/release-assets/CHANGES.md",
+      "bytes": 2186,
+      "sha256": "4E848BFD89EED3E6953A19BC431BE161FDE215F130481652E8CB38DEC0655C01"
     }
   ],
   "scan": {
